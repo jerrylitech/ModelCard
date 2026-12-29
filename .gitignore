@@ -1,0 +1,18 @@
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Temporary PDF annotations / exports
+*.tmp
+*.bak

@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLM Model Card Frontmatter Schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "provider",
+    "family",
+    "release_date",
+    "status",
+    "availability",
+    "license",
+    "architecture",
+    "context_window",
+    "modalities",
+    "report_pdf",
+    "sources",
+    "last_updated"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9.-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["active", "deprecated", "preview"]
+    },
+    "availability": {
+      "type": "string",
+      "enum": ["open-weights", "api-only", "weights-and-api"]
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "architecture": {
+      "type": "string",
+      "enum": ["Dense", "MoE", "Hybrid", "Unknown"]
+    },
+    "total_params": {
+      "type": ["string", "null"]
+    },
+    "active_params": {
+      "type": ["string", "null"]
+    },
+    "context_window": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "max_output_tokens": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "modalities": {
+      "type": "object",
+      "required": ["input", "output"]
+    },
+    "capabilities": {
+      "type": "array"
+    },
+    "report_pdf": {
+      "type": ["string", "null"]
+    },
+    "sources": {
+      "type": "object",
+      "properties": {
+        "official_card": { "type": ["string", "null"] },
+        "paper": { "type": ["string", "null"] },
+        "github": { "type": ["string", "null"] },
+        "huggingface": { "type": ["string", "null"] },
+        "modelscope": { "type": ["string", "null"] }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}
