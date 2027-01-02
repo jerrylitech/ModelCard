@@ -56,6 +56,7 @@ python3 scripts/build_index.py
 
 | Model | Provider | Release | Availability | Architecture & Params | Context | Report | Open Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Grok 5](models/xai/grok-5/README.md) | xAI | 2026-12-31 | `api-only` (Proprietary) | Unknown (1.8T) | 576K | — | — |
 | [Claude Opus 5.6](models/anthropic/claude-opus-5.6/README.md) | Anthropic | 2026-12-21 | `api-only` (Proprietary) | Unknown (Undisclosed) | 1M | — | — |
 | [DeepSeek-V4.1-Flash](models/deepseek/deepseek-v4.1-flash/README.md) | DeepSeek | 2026-12-14 | `weights-and-api` (MIT) | MoE (552B / 16B (decode) / 8B (prefill) active) | 1M | [PDF](models/deepseek/deepseek-v4.1-flash/deepseek-v4.1-flash.pdf) | [GitHub](https://github.com/deepseek-ai) · [HF](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) |
 | [GLM-5.4](models/zhipu/glm-5.4/README.md) | Zhipu AI | 2026-12-01 | `api-only` (Proprietary) | Hybrid (754B / 40B active) | 1M | — | [GitHub](https://github.com/zai-org/GLM-5) · [HF](https://huggingface.co/zai-org/GLM-5.3) |
