@@ -56,6 +56,7 @@ python3 scripts/build_index.py
 
 | Model | Provider | Release | Availability | Architecture & Params | Context | Report | Open Source |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [Grok 5](models/xai/grok-5/README.md) | xAI | 2026-12-31 | `api-only` (Proprietary) | Unknown (1.8T) | 576K | — | — |
 | [Claude Opus 5.6](models/anthropic/claude-opus-5.6/README.md) | Anthropic | 2026-12-21 | `api-only` (Proprietary) | Unknown (Undisclosed) | Undisclosed | — | — |
 | [Gemini 4 Neon](models/google/gemini-4-neon/README.md) | Google | 2026-11-01 | `api-only` (Proprietary) | Unknown (Undisclosed) | 1M | [PDF](models/google/gemini-4-neon/gemini-4-neon.pdf) | — |
 | [Hunyuan-A13B](models/tencent/hunyuan-a13b/README.md) | Tencent | 2026-09-23 | `open-weights` (Tencent Hunyuan Community License) | MoE (80B / 13B active) | 256K | [PDF](models/tencent/hunyuan-a13b/hunyuan-a13b.pdf) | [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan-A13B) · [HF](https://huggingface.co/tencent) |
