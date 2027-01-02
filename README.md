@@ -58,6 +58,7 @@ python3 scripts/build_index.py
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Claude Opus 5.6](models/anthropic/claude-opus-5.6/README.md) | Anthropic | 2026-12-21 | `api-only` (Proprietary) | Unknown (Undisclosed) | 1M | — | — |
 | [DeepSeek-V4.1-Flash](models/deepseek/deepseek-v4.1-flash/README.md) | DeepSeek | 2026-12-14 | `weights-and-api` (MIT) | MoE (552B / 16B (decode) / 8B (prefill) active) | 1M | [PDF](models/deepseek/deepseek-v4.1-flash/deepseek-v4.1-flash.pdf) | [GitHub](https://github.com/deepseek-ai) · [HF](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) |
+| [GLM-5.4](models/zhipu/glm-5.4/README.md) | Zhipu AI | 2026-12-01 | `api-only` (Proprietary) | Hybrid (754B / 40B active) | 1M | — | [GitHub](https://github.com/zai-org/GLM-5) · [HF](https://huggingface.co/zai-org/GLM-5.3) |
 | [MiMo-V2.6 (Pro & Flash)](models/xiaomi/mimo-v2.6/README.md) | Xiaomi | 2026-12-01 | `open-weights` (MIT) | Hybrid (1.02T (Pro) / 310B (Flash) / 42B (Pro) / 15B (Flash) active) | 1M | [PDF](models/xiaomi/mimo-v2.6/mimo-v2.6.pdf) | [GitHub](https://github.com/XiaomiMiMo) · [HF](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL) |
 | [GPT-6.3 Astra](models/openai/gpt-6.3-astra/README.md) | OpenAI | 2026-11-01 | `api-only` (Proprietary) | Unknown (Undisclosed) | Undisclosed | — | [GitHub](https://github.com/openai/preparedness) |
 | [Gemini 4 Neon](models/google/gemini-4-neon/README.md) | Google | 2026-11-01 | `api-only` (Proprietary) | Unknown (Undisclosed) | 1M | [PDF](models/google/gemini-4-neon/gemini-4-neon.pdf) | — |
